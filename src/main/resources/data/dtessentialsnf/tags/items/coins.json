@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "#dtessentialsnf:coins/copper",
-    "#dtessentialsnf:coins/silver",
-    "#dtessentialsnf:coins/gold",
-    "#dtessentialsnf:coins/platinum"
-  ]
-}

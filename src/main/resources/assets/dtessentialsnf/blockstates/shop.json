@@ -1,8 +1,0 @@
-{
-  "variants": {
-    "facing=north": { "model": "dtessentialsnf:block/shop",  "y": 90 },
-    "facing=east":  { "model": "dtessentialsnf:block/shop", "y": 180 },
-    "facing=south": { "model": "dtessentialsnf:block/shop", "y": 270 },
-    "facing=west":  { "model": "dtessentialsnf:block/shop" }
-  }
-}

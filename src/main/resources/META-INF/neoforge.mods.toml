@@ -1,0 +1,27 @@
+# src/main/resources/META-INF/neoforge.mods.toml
+modLoader="javafml"
+loaderVersion="[2,)"
+license="NIT"
+
+[[mods]]
+modId="dthardcoreplus"
+version="1.2.2"
+displayName="Downtime's Hardcore Plus"
+authors="Swirly, BlazeTBG"
+description='''Everything you need to get started in DowntimeMC.'''
+
+# Required: NeoForge for 1.21.1
+[[dependencies.dthardcoreplus]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.1,)"
+ordering="NONE"
+side="BOTH"
+
+# Required: Minecraft 1.21.1 (allow patch updates up to <1.21.2)
+[[dependencies.dthardcoreplus]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
